@@ -1,41 +1,5 @@
 export const models=[
   {
-    "name": "AE86 Trueno",
-    "detail": "Standalone original viewer model",
-    "project": "AE86 Studio",
-    "type": "Procedural",
-    "folder": "ae86",
-    "mode": "build",
-    "source": "ae86/index.html"
-  },
-  {
-    "name": "AE86 Trueno",
-    "detail": "Akina racing project geometry",
-    "project": "Akina",
-    "type": "Procedural",
-    "folder": "akina",
-    "mode": "build",
-    "source": "akina/index.html"
-  },
-  {
-    "name": "Neon Orbit Globe",
-    "detail": "Original GLB · 13 meshes",
-    "project": "Teratech Homepage",
-    "type": "GLB",
-    "mode": "glb",
-    "source": "assets/neon-orbit-globe.glb",
-    "repo": "Teratech-Homepage"
-  },
-  {
-    "name": "Orbital Earth",
-    "detail": "Original planetary shader and four maps",
-    "project": "Orbital",
-    "type": "Procedural",
-    "folder": "orbital",
-    "mode": "build",
-    "source": "orbital/planet.js"
-  },
-  {
     "name": "Toyota AE86",
     "detail": "Trueno",
     "project": "Touge Rush",
@@ -43,7 +7,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 0,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mazda RX-7 FD",
@@ -53,17 +18,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 1,
-    "source": "touge-rush/vehicle.js"
-  },
-  {
-    "name": "Mazda RX-7 FC",
-    "detail": "FC3S",
-    "project": "Touge Rush",
-    "type": "Procedural",
-    "folder": "touge-rush",
-    "mode": "vehicle",
-    "id": 2,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Nissan GT-R R34",
@@ -73,7 +29,39 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 3,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
+  },
+  {
+    "name": "AE86 Trueno",
+    "detail": "Standalone original viewer model",
+    "project": "AE86 Studio",
+    "type": "Procedural",
+    "folder": "ae86",
+    "mode": "build",
+    "source": "ae86/index.html",
+    "category": "Cars"
+  },
+  {
+    "name": "AE86 Trueno",
+    "detail": "Akina racing project geometry",
+    "project": "Akina",
+    "type": "Procedural",
+    "folder": "akina",
+    "mode": "build",
+    "source": "akina/index.html",
+    "category": "Cars"
+  },
+  {
+    "name": "Mazda RX-7 FC",
+    "detail": "FC3S",
+    "project": "Touge Rush",
+    "type": "Procedural",
+    "folder": "touge-rush",
+    "mode": "vehicle",
+    "id": 2,
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Honda Civic EK9",
@@ -83,7 +71,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 4,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Honda NSX NA1",
@@ -93,7 +82,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 5,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mazda RX-7 FB",
@@ -103,7 +93,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 6,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Nissan GT-R R32",
@@ -113,7 +104,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 7,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Subaru Impreza STI",
@@ -123,7 +115,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 8,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mitsubishi Lancer Evo VI",
@@ -133,7 +126,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 9,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Nissan GT-R R35",
@@ -143,7 +137,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 10,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Perodua Myvi",
@@ -153,7 +148,8 @@ export const models=[
     "folder": "touge-rush",
     "mode": "vehicle",
     "id": 11,
-    "source": "touge-rush/vehicle.js"
+    "source": "touge-rush/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Toyota AE86",
@@ -163,7 +159,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 0,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mazda RX-7 FD",
@@ -173,7 +170,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 1,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mazda RX-7 FC",
@@ -183,7 +181,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 2,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Nissan GT-R R34",
@@ -193,7 +192,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 3,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Honda Civic EK9",
@@ -203,7 +203,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 4,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Honda NSX NA1",
@@ -213,7 +214,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 5,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Mazda RX-7 FB",
@@ -223,7 +225,8 @@ export const models=[
     "folder": "touge-rush-uat",
     "mode": "vehicle",
     "id": 6,
-    "source": "touge-rush-uat/vehicle.js"
+    "source": "touge-rush-uat/vehicle.js",
+    "category": "Cars"
   },
   {
     "name": "Ferrari SF-26",
@@ -233,7 +236,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 0,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Ferrari SF-26",
@@ -243,7 +247,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 1,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Mercedes W17",
@@ -253,7 +258,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 2,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Mercedes W17",
@@ -263,7 +269,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 3,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "McLaren MCL40",
@@ -273,7 +280,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 4,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "McLaren MCL40",
@@ -283,7 +291,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 5,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Red Bull Racing RB22",
@@ -293,7 +302,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 6,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Red Bull Racing RB22",
@@ -303,7 +313,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 7,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Aston Martin AMR26",
@@ -313,7 +324,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 8,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Aston Martin AMR26",
@@ -323,7 +335,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 9,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Alpine A526",
@@ -333,7 +346,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 10,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Alpine A526",
@@ -343,7 +357,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 11,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Haas VF-26",
@@ -353,7 +368,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 12,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Haas VF-26",
@@ -363,7 +379,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 13,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Racing Bulls VCARB 03",
@@ -373,7 +390,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 14,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Racing Bulls VCARB 03",
@@ -383,7 +401,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 15,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Williams FW48",
@@ -393,7 +412,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 16,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Williams FW48",
@@ -403,7 +423,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 17,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Audi R26",
@@ -413,7 +434,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 18,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Audi R26",
@@ -423,7 +445,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 19,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Cadillac MAC-26",
@@ -433,7 +456,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 20,
-    "source": "apex-20/car.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Cadillac MAC-26",
@@ -443,17 +467,8 @@ export const models=[
     "folder": "apex-20",
     "mode": "formula",
     "id": 21,
-    "source": "apex-20/car.js"
-  },
-  {
-    "name": "Pit crew mechanic",
-    "detail": "Original pit crew geometry",
-    "project": "APEX-20",
-    "type": "Procedural",
-    "folder": "apex-20",
-    "mode": "crew",
-    "id": 0,
-    "source": "apex-20/world.js"
+    "source": "apex-20/car.js",
+    "category": "Cars"
   },
   {
     "name": "Ferrari SF-25",
@@ -463,7 +478,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 0,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Ferrari SF-25",
@@ -473,7 +489,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 1,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Mercedes W16",
@@ -483,7 +500,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 2,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Mercedes W16",
@@ -493,7 +511,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 3,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "McLaren MCL39",
@@ -503,7 +522,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 4,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "McLaren MCL39",
@@ -513,7 +533,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 5,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Red Bull Racing RB21",
@@ -523,7 +544,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 6,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Red Bull Racing RB21",
@@ -533,7 +555,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 7,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Aston Martin AMR25",
@@ -543,7 +566,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 8,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Aston Martin AMR25",
@@ -553,7 +577,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 9,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Alpine A525",
@@ -563,7 +588,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 10,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Alpine A525",
@@ -573,7 +599,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 11,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Haas VF-25",
@@ -583,7 +610,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 12,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Haas VF-25",
@@ -593,7 +621,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 13,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Racing Bulls VCARB 02",
@@ -603,7 +632,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 14,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Racing Bulls VCARB 02",
@@ -613,7 +643,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 15,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Williams FW47",
@@ -623,7 +654,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 16,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Williams FW47",
@@ -633,7 +665,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 17,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Sauber C45",
@@ -643,7 +676,8 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 18,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
   },
   {
     "name": "Sauber C45",
@@ -653,7 +687,99 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "formula",
     "id": 19,
-    "source": "rosso-gp/car.js"
+    "source": "rosso-gp/car.js",
+    "category": "Cars"
+  },
+  {
+    "name": "Hong Kong Taxi",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "taxi",
+    "id": 0,
+    "category": "Cars",
+    "source": "harbour-walk/src/drive.js"
+  },
+  {
+    "name": "Dragon Café",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "shop",
+    "id": 0,
+    "category": "Shops",
+    "source": "harbour-walk/src/nightmarket.js"
+  },
+  {
+    "name": "Kam Shing Restaurant",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "shop",
+    "id": 2,
+    "category": "Shops",
+    "source": "harbour-walk/src/nightmarket.js"
+  },
+  {
+    "name": "Midnight Diner",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "shop",
+    "id": 3,
+    "category": "Shops",
+    "source": "harbour-walk/src/nightmarket.js"
+  },
+  {
+    "name": "Visitor · casual",
+    "detail": "Original articulated character",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "person",
+    "id": 1,
+    "category": "Characters",
+    "source": "harbour-walk/src/figures.js",
+    "pose": "relax"
+  },
+  {
+    "name": "Visitor · photographer",
+    "detail": "Original articulated character",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "person",
+    "id": 2,
+    "category": "Characters",
+    "source": "harbour-walk/src/figures.js",
+    "pose": "photo"
+  },
+  {
+    "name": "Visitor · model",
+    "detail": "Original articulated character",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "person",
+    "id": 4,
+    "category": "Characters",
+    "source": "harbour-walk/src/figures.js",
+    "pose": "model"
+  },
+  {
+    "name": "Pit crew mechanic",
+    "detail": "Original pit crew geometry",
+    "project": "APEX-20",
+    "type": "Procedural",
+    "folder": "apex-20",
+    "mode": "crew",
+    "id": 0,
+    "source": "apex-20/world.js",
+    "category": "Characters"
   },
   {
     "name": "Pit crew mechanic",
@@ -663,6 +789,154 @@ export const models=[
     "folder": "rosso-gp",
     "mode": "crew",
     "id": 0,
-    "source": "rosso-gp/world.js"
+    "source": "rosso-gp/world.js",
+    "category": "Characters"
+  },
+  {
+    "name": "Tokyo Tower",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "jp",
+    "id": 0,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Eiffel Tower",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "fr",
+    "id": 0,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Great Pyramid of Giza",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "eg",
+    "id": 0,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Statue of Liberty",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "us",
+    "id": 1,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Christ the Redeemer",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "br",
+    "id": 0,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Cape Town Stadium",
+    "detail": "Original Orbital game landmark",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "landmark",
+    "country": "za",
+    "id": 0,
+    "category": "Buildings & Landmarks",
+    "source": "orbital/places.js"
+  },
+  {
+    "name": "Street tree",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "tree",
+    "id": 0,
+    "category": "Street Props",
+    "source": "harbour-walk/src/scenery.js"
+  },
+  {
+    "name": "Palm tree",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "tree",
+    "id": 1,
+    "category": "Street Props",
+    "source": "harbour-walk/src/scenery.js"
+  },
+  {
+    "name": "Street lamp",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "lamp",
+    "id": 0,
+    "category": "Street Props",
+    "source": "harbour-walk/src/scenery.js"
+  },
+  {
+    "name": "Wooden bench",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "bench",
+    "id": 0,
+    "category": "Street Props",
+    "source": "harbour-walk/src/scenery.js"
+  },
+  {
+    "name": "Motorbike",
+    "detail": "Original game model",
+    "project": "Harbour Walk",
+    "type": "Procedural",
+    "folder": "harbour",
+    "mode": "bike",
+    "id": 0,
+    "category": "Other Vehicles",
+    "source": "harbour-walk/src/drive.js"
+  },
+  {
+    "name": "Neon Orbit Globe",
+    "detail": "Original GLB · 13 meshes",
+    "project": "Teratech Homepage",
+    "type": "GLB",
+    "mode": "glb",
+    "source": "assets/neon-orbit-globe.glb",
+    "repo": "Teratech-Homepage",
+    "category": "Other 3D Models"
+  },
+  {
+    "name": "Orbital Earth",
+    "detail": "Original planetary shader and four maps",
+    "project": "Orbital",
+    "type": "Procedural",
+    "folder": "orbital",
+    "mode": "build",
+    "source": "orbital/planet.js",
+    "category": "Other 3D Models"
   }
 ];
